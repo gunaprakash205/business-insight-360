@@ -70,33 +70,23 @@ The dashboard includes:
 
 
 
-## 📂 Repository Structure
-
-
-├── Dashboard.pbix
-├── global_ecommerce_sales.csv
-├── Images/
-├── README.md
-└── LICENSE
-
-
 
 
 ## 📸 Dashboard Preview
 
 ### Overview Dashboard
 
-![Overview](dashboard overview.png)
+![Overview](dashboard%20overview.png)
 
 
 ### Geography Dashboard
 
-![Overview](dashboard geography.png)
+![Overview](dashboard%20geography.png)
 
 
 ### Products Dashboard
 
-![Overview](dashboard products.png)
+![Overview](dashboard%20products.png)
 
 
 
